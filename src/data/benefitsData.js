@@ -4927,5 +4927,21 @@ export const BENEFITS_DATA = [
     "requirements": "Đăng ký dùng thử và bật tùy chọn \"Academic pricing\" dành cho sinh viên, giảng viên trường đại học tại bước đăng ký thuê bao.",
     "dealType": "discount",
     "isHot": false
+  },
+  {
+    "id": "b340",
+    "title": "JustMac.app – Thuê Mac thật để lập trình iOS",
+    "category": "Tech & Software",
+    "value": "Giảm 10% cho một lần thanh toán với mã STUDENT10",
+    "description": "Thuê máy Mac thật theo ngày hoặc theo tuần và dùng ngay trên trình duyệt để build, ký và tải ứng dụng iOS lên App Store bằng Xcode, không cần sở hữu máy Mac. Phù hợp cho đồ án và môn học lập trình iOS khi bạn chỉ có laptop Windows.",
+    "scope": "Global",
+    "location": "Toàn cầu / Online",
+    "lifetime": false,
+    "updatedDate": "2027-01-01",
+    "savings": 4,
+    "link": "https://justmac.app/en/mac-for-students",
+    "requirements": "Dành cho người từ 18 tuổi trở lên đang học lập trình (đại học, bootcamp hoặc tự học). Không cần email .edu hay thẻ sinh viên: nhập mã STUDENT10 khi thanh toán. Mã áp dụng cho một lần thanh toán, các lần gia hạn tự động tính giá đầy đủ.",
+    "dealType": "discount",
+    "isHot": false
   }
 ];
